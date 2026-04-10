@@ -35,10 +35,6 @@ int call_compiler(char* input) {
 }
 
 int main(int argc, char** argv) {
-    if(argc != 3) {
-        std::cout << usage;
-        return 1;
-    }
     char* args[] = {
         bic, preproc_flag_one, preproc_flag_two, argv[1], name_flag,
         tempname_one, nullptr
